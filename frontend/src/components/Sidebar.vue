@@ -12,7 +12,7 @@
     :class="{aberto: menuAberto}"
   >
 
-    <h2>TFC EKUIKUI II</h2>
+    <h2>TFC</h2>
 
     <template v-if="role === 'estudante'">
 
